@@ -3,3 +3,5 @@
 [[Information for foreigners arriving in Sweden]]
 
 [[Lab Information]]
+
+[[pictures]]
